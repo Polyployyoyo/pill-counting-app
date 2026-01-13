@@ -1,0 +1,36 @@
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints & autosave
+.ipynb_checkpoints/
+*.ipynb_autosave
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# Virtual environment (other common names)
+.env/
+.pytest_cache/
+
+# Data & outputs (adjust as you need)
+pill/dataset/
+tray/dataset/
+models/
+runs/
