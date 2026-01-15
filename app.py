@@ -61,7 +61,7 @@ def process_static_image(image_input, model):
     model_input_img = preprocess_for_model(image_input)
 
     # 2. Run Model
-    results = model(model_input_img)
+    results = model(model_input_img, conf=0.5)
 
     # 3. เตรียมตัวแปรวาดผลลัพธ์
     annotated_img = original_img_array.copy()
@@ -154,7 +154,7 @@ class VideoProcessor(VideoTransformerBase):
             processed_frame = preprocess_for_model(img_color)
 
             # 2. ให้ Model ทำนายจากภาพขาวดำ
-            results = model(processed_frame)
+            results = model(processed_frame, conf=0.5)
             count = 0
 
             # 3. วาดผลลัพธ์ลงบน "img_color" (ภาพสีต้นฉบับ)
